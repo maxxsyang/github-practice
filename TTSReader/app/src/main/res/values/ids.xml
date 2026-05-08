@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 文字选中浮动菜单：朗读选中文字 -->
+    <item name="action_read_selected" type="id" />
+</resources>

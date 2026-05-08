@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#1976D2</color>
+    <color name="colorPrimaryDark">#1565C0</color>
+    <color name="colorAccent">#42A5F5</color>
+
+    <color name="bg_primary">#F5F5F5</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_hint">#BDBDBD</color>
+
+    <color name="status_playing">#1976D2</color>
+    <color name="status_paused">#F57C00</color>
+    <color name="status_error">#D32F2F</color>
+    <color name="status_ready">#388E3C</color>
+</resources>

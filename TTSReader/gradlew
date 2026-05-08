@@ -1,0 +1,3 @@
+#!/bin/sh
+# Gradle wrapper stub — replace with actual gradlew from Android Studio
+exec gradle "$@"

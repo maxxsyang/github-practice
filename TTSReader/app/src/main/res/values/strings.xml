@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">讯飞有声朗读</string>
+
+    <!-- 状态文字 -->
+    <string name="status_ready">就绪，等待朗读</string>
+    <string name="status_playing">朗读中…</string>
+    <string name="status_paused">已暂停</string>
+    <string name="status_stopped">已停止</string>
+    <string name="status_initializing">正在初始化语音引擎…</string>
+    <string name="status_engine_error">语音引擎初始化失败，请确认已安装讯飞有声</string>
+    <string name="status_no_text">没有可朗读的文字，请先输入或打开文件</string>
+
+    <!-- 按钮 -->
+    <string name="btn_open_file">打开文件</string>
+    <string name="btn_play">朗读</string>
+    <string name="btn_pause">暂停</string>
+    <string name="btn_stop">停止</string>
+    <string name="btn_read_selection">朗读选中文字</string>
+
+    <!-- 语速 -->
+    <string name="speed_label">语速</string>
+    <string name="speed_min">0.25x</string>
+    <string name="speed_max">3.0x</string>
+
+    <!-- 输入提示 -->
+    <string name="hint_input">在此输入或粘贴文字……\n\n也可点击"打开文件"读取 TXT 文件，\n或长按选中文字后点击"朗读选中文字"。</string>
+
+    <!-- 通知 -->
+    <string name="notification_channel_id">tts_playback</string>
+    <string name="notification_channel_name">朗读服务</string>
+    <string name="notification_title">讯飞有声朗读</string>
+    <string name="notification_text_playing">正在朗读…</string>
+    <string name="notification_text_paused">已暂停</string>
+    <string name="notification_action_pause">暂停</string>
+    <string name="notification_action_resume">继续</string>
+    <string name="notification_action_stop">停止</string>
+
+    <!-- 对话框 -->
+    <string name="dialog_engine_missing_title">未找到讯飞语音引擎</string>
+    <string name="dialog_engine_missing_msg">未检测到科大讯飞 TTS 引擎，将使用系统默认语音引擎。\n\n如需使用讯飞有声，请先安装"讯飞有声"或"讯飞输入法"并在系统设置中设为默认 TTS 引擎。</string>
+    <string name="dialog_ok">确定</string>
+    <string name="dialog_go_settings">去设置</string>
+
+    <!-- 菜单 -->
+    <string name="menu_read_selected">朗读选中文字</string>
+    <string name="menu_clear">清空文字</string>
+    <string name="menu_copy_all">全选复制</string>
+</resources>
